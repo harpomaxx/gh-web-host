@@ -19,12 +19,12 @@ The two promises reinforced each other. Knowledge was difficult to obtain,
 and those who possessed it were scarce. A degree therefore gave access not
 only to a profession, but also to a better economic position.
 
-That arrangement was never universal. University required opportunity,
-preparation, discipline, and a certain kind of academic ability. Not
-everyone could enter, and not everyone who entered could finish. Fairly or
-not, the degree became a signal: the person holding it was assumed to know
-things that most people did not and to be capable of work that most people
-could not do.
+For most of their history, universities admitted a minority of each
+generation. Entry required opportunity, preparation, discipline, and a
+certain kind of academic ability. Not everyone could enter, and not
+everyone who entered could finish. Fairly or not, the degree became a
+signal: the person holding it was assumed to know things that most people
+did not and to be capable of work that most people could not do.
 
 Artificial intelligence is beginning to weaken that signal.
 
@@ -49,13 +49,16 @@ In one limited sense, **the undergraduate degree may be following the path
 of the high school diploma**.
 
 The analogy is not that AI will cause everyone to attend university. It is
-that what once counted as advanced preparation can gradually become an
-expected foundation. In the United States, the proportion of 18-year-olds
+that what once counted as advanced preparation can gradually become the
+expected baseline. In the United States, the proportion of 18-year-olds
 receiving a high school diploma rose from about 9 percent in 1910 to more
-than half in 1940 (Goldin & Katz, 1997). University education later
-experienced its own version of this transition as employers began demanding
-bachelor's degrees for jobs that had not previously required them (Fuller &
-Raman, 2017).
+than half in 1940 (Goldin & Katz, 1997). Argentina extended compulsory
+schooling through the end of secondary education only in 2006, with its
+national education law (Ley de Educación Nacional 26.206). University
+education has since gone through its own version of the transition, as
+employers began demanding bachelor's degrees for jobs that had not
+previously required them, until the degree stopped marking unusual
+preparation and became a default entry requirement (Fuller & Raman, 2017).
 
 AI adds a different kind of pressure. It makes established knowledge and
 routine intellectual work easier to access and reproduce. The degree may
@@ -64,8 +67,11 @@ that happens, universities will need to demonstrate something beyond
 mastery of established material: the capacity to formulate a problem,
 evaluate evidence, and work where no answer has been specified in advance.
 
-If established knowledge becomes foundational rather than distinctive, the
-next question is where intellectual value moves. The distinction between
+Established knowledge has always been the platform on which new knowledge
+is built; the change is that possessing it no longer distinguishes its
+holder. If it becomes the expected baseline rather than a marker of unusual
+preparation, the next question is where intellectual value moves. The
+distinction between
 reproducing a procedure and directing intellectual work is not new. In de
 Prony's production of logarithmic and trigonometric tables, mathematicians
 designed the methods while human “computers”—famously,
@@ -87,7 +93,7 @@ endpoint of higher education. It must be the preparation for work in which
 the answer is not already available.
 
 The degree may therefore have to move in two directions at once: its taught
-component becomes more like high school—a necessary foundation—while its
+component becomes more like high school—a shared baseline—while its
 culminating work becomes more like research.
 
 The bachelor's thesis is an obvious place to begin.
@@ -95,7 +101,8 @@ The bachelor's thesis is an obvious place to begin.
 A thesis should provide evidence of what the student can do, not merely of
 what they can submit. That requires a supervised process in which the
 student formulates the problem, explains the decisions, confronts evidence,
-and defends the result. The use of AI is not itself the problem. The
+and defends the result. Such a process does not demand a finished
+researcher; it develops one. The use of AI is not itself the problem. The
 problem is work in which the student's intellectual contribution can no
 longer be identified.
 
@@ -115,6 +122,13 @@ In this limited sense, the bachelor's degree may have to move closer to the
 PhD. Not in duration, specialization, or the expectation of a major
 scientific contribution, but in spirit: students should spend at least some
 time working where no answer has been specified in advance.
+
+This is not a proposal to turn every program into research training. In
+many professions, reliably executing established procedures is exactly what
+a degree should certify, and that competence remains necessary and
+valuable. The question AI raises there is the same in kind: the
+certification must still prove that the graduate, not a model, can do the
+work.
 
 Universities do not have to compete with AI at producing explanations of
 what humanity already knows. They must teach the foundations and then test
