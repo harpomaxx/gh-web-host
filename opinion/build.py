@@ -359,7 +359,7 @@ def main():
             if image_url else ""
         )
         draft_notice = (
-            '    <p class="draft-notice">Draft — work in progress</p>\n'
+            '    <p class="draft-notice">Draft: work in progress</p>\n'
             if is_draft else ""
         )
         robots_meta = (
